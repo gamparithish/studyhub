@@ -1,0 +1,185 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                    STUDYHUB - LOCAL SETUP QUICK REFERENCE                  ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+⏱️  TOTAL TIME: ~10 minutes (first time setup)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ PREREQUISITE CHECKLIST
+
+  [ ] Node.js v18+ installed (check: node --version)
+  [ ] pnpm installed (check: pnpm --version)
+  [ ] Code editor (VS Code recommended)
+  [ ] Supabase account with project
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 SETUP STEPS (5 minutes)
+
+STEP 1: Download Project
+  → Download ZIP from v0.app
+  → Extract to your desired folder
+  → Open terminal in extracted folder
+
+STEP 2: Install Dependencies
+  $ pnpm install
+  ⏳ Wait 2-5 minutes...
+
+STEP 3: Create .env.local
+  → Create file: .env.local
+  → Add these lines:
+     NEXT_PUBLIC_SUPABASE_URL=<your_url>
+     NEXT_PUBLIC_SUPABASE_ANON_KEY=<your_key>
+  → Get values from Supabase > Settings > API
+
+STEP 4: Start Dev Server
+  $ pnpm dev
+  ✓ Wait for "Ready in X.Xs"
+
+STEP 5: Open Browser
+  → Go to http://localhost:3000
+  ✓ You're done!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 ENVIRONMENT VARIABLES
+
+Create .env.local in project root:
+
+  NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+  NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+
+Where to find:
+  1. Open Supabase dashboard
+  2. Go to Settings → API
+  3. Copy URL and anon key
+  4. Paste into .env.local
+
+⚠️  IMPORTANT: Never commit .env.local to Git!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 TESTING THE APP
+
+Create Test Account:
+  1. Click "Sign Up" on landing page
+  2. Email: test@example.com
+  3. Password: TestPassword123!
+  4. Name: Test User
+  5. Click "Create Account"
+  6. Check email for verification link
+  7. Click link to verify
+  8. ✓ Logged in!
+
+Try These Features:
+  ✓ Dashboard - View stats
+  ✓ Courses - Browse courses
+  ✓ Quizzes - Take a quiz
+  ✓ Resources - View materials
+  ✓ Study Rooms - Create room
+  ✓ AI Tutor - Chat with AI
+  ✓ Profile - View achievements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 USEFUL COMMANDS
+
+# Start dev server
+pnpm dev
+
+# Build for production
+pnpm build
+
+# Start production build
+pnpm start
+
+# Install new package
+pnpm add <package>
+
+# Stop dev server
+Ctrl + C (Windows/Linux)
+Cmd + C (Mac)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TROUBLESHOOTING
+
+❌ "Port 3000 is already in use"
+✅ Use different port: pnpm dev -p 3001
+
+❌ "Cannot find module 'next'"
+✅ Reinstall: rm -rf node_modules && pnpm install
+
+❌ ".env.local not working"
+✅ Restart dev server: Ctrl + C, then pnpm dev
+
+❌ "Supabase connection failed"
+✅ Check .env.local values
+✅ Verify Supabase project is active
+✅ Check internet connection
+
+❌ "Database tables missing"
+✅ Tables auto-created from schema
+✅ Check Supabase SQL Editor
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION FILES
+
+Start with these (in order):
+  1. LOCAL_SETUP.md ........... Detailed setup guide (READ THIS!)
+  2. QUICK_START.md ........... Feature demo guide
+  3. README.md ................ Full documentation
+  4. DEPLOYMENT.md ............ How to deploy to Vercel
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 PRO TIPS
+
+✓ Use VS Code with Thunder Client for testing APIs
+✓ Open DevTools (F12) to check console for errors
+✓ Check terminal output for server errors
+✓ Use Supabase dashboard to view database
+✓ Read LOCAL_SETUP.md for detailed help
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 FOR YOUR PROFESSOR DEMO
+
+Before the demo:
+  [ ] Run locally and test all features
+  [ ] Create test account(s)
+  [ ] Practice the demo flow
+  [ ] Prepare explanations
+  [ ] Have documentation ready
+  [ ] Back up your code (Git or Cloud)
+
+Demo Flow (5-10 minutes):
+  1. Show landing page
+  2. Sign up / Login
+  3. Show Dashboard
+  4. Browse Courses & Resources
+  5. Take a Quiz (shows auto-grading)
+  6. Create Study Room
+  7. Chat with AI Tutor
+  8. Show Admin Dashboard
+  9. Show Profile & Achievements
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 YOU'RE ALL SET!
+
+Ready to go? Run these commands:
+
+  $ cd <your-project-folder>
+  $ pnpm install
+  $ pnpm dev
+
+Then open: http://localhost:3000
+
+Questions? Read: LOCAL_SETUP.md
+
+Have fun! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
